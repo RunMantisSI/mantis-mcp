@@ -1,0 +1,14 @@
+{
+  "name": "@runmantis/mcp",
+  "version": "1.0.1",
+  "description": "Mantis image and video tools for MCP clients",
+  "type": "module",
+  "bin": { "runmantis-mcp": "./index.js" },
+  "engines": { "node": ">=22" },
+  "files": ["index.js", "tools.js", "client.js", "README.md"],
+  "homepage": "https://app.runmantis.si/mcp",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "runmantis-mcp"
+version = "1.0.1"
+description = "Mantis image and video inference tools for MCP clients"
+requires-python = ">=3.11"
+dependencies = ["aiohttp==3.13.3", "mcp==2.3.0"]
+
+[project.scripts]
+runmantis-mcp = "mantis_mcp.__main__:main"
+
+[tool.setuptools]
+packages = ["mantis_mcp"]
+package-dir = {mantis_mcp = "."}
+include-package-data = false
